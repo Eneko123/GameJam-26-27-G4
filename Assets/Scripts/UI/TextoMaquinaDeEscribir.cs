@@ -9,7 +9,7 @@ public class EfectoMaquinaDeEscribir : MonoBehaviour
     public TextMeshProUGUI textoUI;
     public string[] mensajes = new string[5];
 
-    public float velocidad = 0.05f;
+    public float velocidad = 1f;
 
     
     public AudioSource audioSource;
@@ -45,7 +45,7 @@ public class EfectoMaquinaDeEscribir : MonoBehaviour
                 yield return new WaitForSeconds(velocidad);
             }
 
-            yield return new WaitForSeconds(3f);
+            yield return new WaitForSeconds(2f);
             textoUI.text = "";
         }
 
