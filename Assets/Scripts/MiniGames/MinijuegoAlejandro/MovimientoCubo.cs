@@ -27,8 +27,8 @@ public class MovimientoCubo : MonoBehaviour, IMinijuego
     {
         rb2d.linearVelocity = Vector2.zero;
         superficiesSuelo.Clear();
-        cargandoSalto = false;
-        tiempoPulsado = 0f;
+       
+       
     }
     //--------------------------------------------------------
     private void Update()
