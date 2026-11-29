@@ -486,7 +486,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: b23ba51ffcaf23c4ca02475172df1ba5, type: 3}
   m_PlayOnAwake: 0
-  m_Volume: 1
+  m_Volume: 0
   m_Pitch: 1
   Loop: 0
   Mute: 0
@@ -3486,7 +3486,7 @@ MonoBehaviour:
   - {fileID: 173385271}
   minijuegos:
   - {fileID: 5783047459211527843}
-  - {fileID: 0}
+  - {fileID: 625836208}
   - {fileID: 2554296575713145011}
   - {fileID: 8853965640483166435}
   - {fileID: 6394367257086016031}
