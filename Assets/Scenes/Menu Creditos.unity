@@ -177,7 +177,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 1908e12820e3db247b8e710bf45c4a3b, type: 3}
+  m_Sprite: {fileID: -2670696434164467666, guid: 5c7f0947b1fc6b8428607fd06fa29538, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -459,20 +459,12 @@ MonoBehaviour:
 
 
 
-    Cinematica:
-
-    Martin
-    Leoz Iturri
 
 
+    Montaje
+    de Minijuegos y Carretera:
 
-
-
-
-    Montaje de Minijuegos y Carretera:
-
-    Eneko Iglesias
-    Galdeano
+    Eneko Iglesias Galdeano
 
     Martin Leoz Iturri
 
@@ -482,7 +474,8 @@ MonoBehaviour:
 
     Menus:
 
-    Alejandro Etayo Diez
+    Alejandro
+    Etayo Diez
 
 
 
@@ -494,8 +487,7 @@ MonoBehaviour:
 
     Amor:
 
-    Marcos
-    Delgado Perez
+    Marcos Delgado Perez
 
 
 
@@ -505,7 +497,8 @@ MonoBehaviour:
 
 
 
-    Ver peliculas con su prima:
+    Ver peliculas
+    con su prima:
 
     Jon Torres Loiti
 
@@ -514,8 +507,8 @@ MonoBehaviour:
 
 
 
-    Vive
-    en un pueblo y se le va la luz:
+    Vive en un pueblo y se le va la
+    luz:
 
     Alejandro Etayo Diez
 
@@ -525,25 +518,14 @@ MonoBehaviour:
 
     Imprevistos:
 
-    Marcos
-    Delgado Perez
+    Marcos Delgado Perez
 
 
 
 
 
-    Jefe de seguridad del GitHub:
-
-    Jon Torres Loiti
-
-
-
-
-
-    El
-    duo Dinamico:
-
-    Alejandro Etayo Diez
+    Jefe
+    de seguridad del GitHub:
 
     Jon Torres Loiti
 
@@ -551,11 +533,21 @@ MonoBehaviour:
 
 
 
+    El duo Dinamico:
+
+    Alejandro
+    Etayo Diez
+
+    Jon Torres Loiti
 
 
 
-    Muchas
-    Garcias Y Galicias por jugar
+
+
+
+
+
+    Muchas Garcias Y Galicias por jugar
 
 '
   m_isRightToLeft: 0

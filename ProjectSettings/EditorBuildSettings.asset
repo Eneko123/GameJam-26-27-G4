@@ -12,7 +12,7 @@ EditorBuildSettings:
     path: Assets/Scenes/Cinematica.unity
     guid: 50b655a9988a36a49a6cf6e81c6d7473
   - enabled: 1
-    path: Assets/Scenes/EscenaMartin.unity
+    path: Assets/Scenes/EscenaConMinijuego2.2.unity
     guid: b156f49504abd754a88d099cbd371489
   - enabled: 1
     path: Assets/Scenes/Menu Creditos.unity
