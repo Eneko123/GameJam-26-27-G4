@@ -2529,8 +2529,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MovimientoCubo
   velocidad: 0.5
   fuerzaSalto: 3
-  tiempoCarga: 0.15
-  cargandoSalto: 0
+  tiempoCarga: 0
+  cargandoSalto: 1
   tiempoPulsado: 0
 --- !u!1 &6298226733968382337
 GameObject:
