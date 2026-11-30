@@ -82,7 +82,7 @@ SpriteRenderer:
   m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 3079434808264247364, guid: 2529f58c0f0f4784d925363eac539680, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.7358491, g: 0.9811321, b: 0.8247302, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -103,6 +103,7 @@ GameObject:
   - component: {fileID: 725731255063147884}
   - component: {fileID: 776043034768681640}
   - component: {fileID: 1177903973430665110}
+  - component: {fileID: 7604067104758495077}
   m_Layer: 0
   m_Name: CocheInicial
   m_TagString: Enemy
@@ -206,11 +207,26 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6484008671207927288}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 626733366bd01834082d800aa520123f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CocheInicial
   velocidad: 2
+  rb: {fileID: 0}
+  lento: 0
+--- !u!114 &7604067104758495077
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6484008671207927288}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed00b1e5fc5bd504e80ae446a442a37e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::cocheEnemy
+  velocidad: 0
   rb: {fileID: 0}
   lento: 0
