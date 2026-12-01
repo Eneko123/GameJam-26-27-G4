@@ -5440,7 +5440,6 @@ MonoBehaviour:
   - {fileID: 2477353297102589728, guid: 98ab8a5956d3e26448eee37c96dae8a9, type: 3}
   - {fileID: 2477353297102589728, guid: 218c16c5303dbfa4e9022494b7384e56, type: 3}
   - {fileID: 2477353297102589728, guid: f48fbb9c0324cf342bf8ddd07e679adc, type: 3}
-  - {fileID: 6484008671207927288, guid: 4b2b499af8dc8ab45ab6115271706b00, type: 3}
   gameManager: {fileID: 101631922}
   tiempoGeneracion: 3
 --- !u!1 &1863579725
@@ -12173,8 +12172,24 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6414817607488049417, guid: d159c4fe7bc51ca4388fd7f7908a530f, type: 3}
+      propertyPath: m_Size.x
+      value: 1.0330992
+      objectReference: {fileID: 0}
+    - target: {fileID: 6414817607488049417, guid: d159c4fe7bc51ca4388fd7f7908a530f, type: 3}
+      propertyPath: m_Size.y
+      value: 1.2452285
+      objectReference: {fileID: 0}
+    - target: {fileID: 6414817607488049417, guid: d159c4fe7bc51ca4388fd7f7908a530f, type: 3}
       propertyPath: m_Enabled
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6414817607488049417, guid: d159c4fe7bc51ca4388fd7f7908a530f, type: 3}
+      propertyPath: m_Offset.x
+      value: 0.005809784
+      objectReference: {fileID: 0}
+    - target: {fileID: 6414817607488049417, guid: d159c4fe7bc51ca4388fd7f7908a530f, type: 3}
+      propertyPath: m_Offset.y
+      value: 0.05465892
       objectReference: {fileID: 0}
     - target: {fileID: 8438137890754978345, guid: d159c4fe7bc51ca4388fd7f7908a530f, type: 3}
       propertyPath: m_LocalPosition.x
