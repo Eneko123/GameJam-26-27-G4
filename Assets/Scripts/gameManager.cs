@@ -23,6 +23,11 @@ public class gameManager : MonoBehaviour
     public GameObject tutorialObject1;
     public GameObject tutorialObject2;
 
+    public float velocidadCarretera = 20f;   // divisor: más alto = el mundo se mueve más lento
+
+    // Unidades de mundo por segundo. Vale 0 si hay choque o victoria (velocidad = 0)
+    public float VelocidadMundo => crshed ? 0f : velocidad / velocidadCarretera;
+
     private void Awake()
     {
         if (instance == null) instance = this;
