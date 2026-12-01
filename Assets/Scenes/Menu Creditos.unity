@@ -403,9 +403,9 @@ MonoBehaviour:
     Arte:
 
     Izaro
-    Criado
+    Criado Garcia
 
-    Nicolas Amann
+    Nicolas Amann Melgosa
 
 
 
@@ -413,18 +413,25 @@ MonoBehaviour:
 
     Escena principal:
 
-    Martin Leoz Iturri
-
-
-
-
-
-
-    Minijuego
-    de Bolas azules:
+    Martin
+    Leoz Iturri
 
     Eneko Iglesias Galdeano
 
+    Alejandro Etayo Diez
+
+    Marcos
+    Delgado Perez
+
+    Izaro Criado Garcia
+
+
+
+
+    Minijuego de Bolas azules:
+
+    Eneko
+    Iglesias Galdeano
 
 
 
@@ -432,15 +439,14 @@ MonoBehaviour:
 
     Minijuego de Saltos:
 
-    Alejandro
-    Etayo Diez
+    Alejandro Etayo Diez
 
 
 
 
 
-
-    Minijuego de Laberinto:
+    Minijuego
+    de Laberinto:
 
     Jon Torres Loiti
 
@@ -448,9 +454,8 @@ MonoBehaviour:
 
 
 
-
-    Minijuego
-    de la Llave y minijuego de Motor:
+    Minijuego de la Llave y minijuego
+    de Motor:
 
     Marcos Delgado Perez
 
@@ -458,13 +463,10 @@ MonoBehaviour:
 
 
 
+    Montaje de Minijuegos y Carretera:
 
-
-
-    Montaje
-    de Minijuegos y Carretera:
-
-    Eneko Iglesias Galdeano
+    Eneko
+    Iglesias Galdeano
 
     Martin Leoz Iturri
 
@@ -474,10 +476,23 @@ MonoBehaviour:
 
     Menus:
 
-    Alejandro
-    Etayo Diez
+    Alejandro Etayo
+    Diez
+
+    Izaro Criado Garcia
+
+    Marcos Delgado Perez
 
 
+
+
+
+    Cinematica:
+
+    Nicolas
+    Amann Melgosa
+
+    Martin Leoz Iturri
 
 
 
@@ -493,12 +508,8 @@ MonoBehaviour:
 
 
 
-
-
-
-
-    Ver peliculas
-    con su prima:
+    Ver
+    peliculas con su prima:
 
     Jon Torres Loiti
 
@@ -506,9 +517,8 @@ MonoBehaviour:
 
 
 
-
-    Vive en un pueblo y se le va la
-    luz:
+    Vive en un pueblo y se
+    le va la luz:
 
     Alejandro Etayo Diez
 
@@ -518,25 +528,14 @@ MonoBehaviour:
 
     Imprevistos:
 
-    Marcos Delgado Perez
+    Marcos Delgado
+    Perez
 
 
 
 
 
-    Jefe
-    de seguridad del GitHub:
-
-    Jon Torres Loiti
-
-
-
-
-
-    El duo Dinamico:
-
-    Alejandro
-    Etayo Diez
+    Jefe de seguridad del GitHub:
 
     Jon Torres Loiti
 
@@ -544,10 +543,22 @@ MonoBehaviour:
 
 
 
+    El
+    duo Dinamico:
+
+    Alejandro Etayo Diez
+
+    Jon Torres Loiti
 
 
 
-    Muchas Garcias Y Galicias por jugar
+
+
+
+
+
+    Muchas
+    Garcias Y Galicias por jugar
 
 '
   m_isRightToLeft: 0
@@ -641,7 +652,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cd51a24bb68603743a2c319a596bcd9d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Creditos
-  velocidad: 0.6
+  velocidad: 70
 --- !u!1 &746337884
 GameObject:
   m_ObjectHideFlags: 0
@@ -1185,10 +1196,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
