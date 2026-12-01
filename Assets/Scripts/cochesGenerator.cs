@@ -16,7 +16,7 @@ public class cochesGenerator : MonoBehaviour
         carriles[3] = new Vector3(0.75f, 10, 0);
 
 
-        InvokeRepeating(nameof(GenerarCoche), 0f, tiempoGeneracion);
+        InvokeRepeating(nameof(GenerarCoche), 3f, tiempoGeneracion);
     }
 
     // Update is called once per frame

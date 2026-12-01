@@ -1,5 +1,6 @@
 using System.Collections;
 using UnityEngine;
+using System.Collections.Generic;
 using UnityEngine.UI;
 
 public class minijuegoManager : MonoBehaviour
@@ -23,7 +24,11 @@ public class minijuegoManager : MonoBehaviour
 
     private gameManager gm;
     private MinijuegoResultado actual;
-    private int ultimo = -1;
+
+    [Header("Selección")]
+    public int rondasSinRepetir = 2;                 // cuántas rondas hay que esperar para repetir un minijuego
+    private readonly List<int> historial = new List<int>();
+
     private Vector3 escalaBarra = Vector3.one;
     private bool detenido;
 
@@ -101,13 +106,26 @@ public class minijuegoManager : MonoBehaviour
         if (gm.ganado) gm.ConfirmarVictoria();
     }
 
-    // Aleatorio sin repetir el minijuego anterior
+    // Aleatorio sin repetir ninguno de los últimos dos minijuegos
     private int ElegirIndice()
     {
+        // Si hay pocos minijuegos, no se pueden excluir tantos (siempre debe quedar al menos uno disponible)
+        int exclusiones = Mathf.Min(rondasSinRepetir, minijuegos.Length - 1);
+
+        // Recorta el historial por si se cambio el valor o el nnmero de minijuegos
+        while (historial.Count > exclusiones)
+            historial.RemoveAt(0);
+
         int i;
         do { i = Random.Range(0, minijuegos.Length); }
-        while (i == ultimo && minijuegos.Length > 1);
-        ultimo = i;
+        while (historial.Contains(i));
+
+        if (exclusiones > 0)
+        {
+            historial.Add(i);
+            if (historial.Count > exclusiones)
+                historial.RemoveAt(0);              // olvida el mas antiguo
+        }
         return i;
     }
 

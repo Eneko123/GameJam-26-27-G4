@@ -49,6 +49,8 @@ public class GameplayUI : MonoBehaviour
         panel.SetActive(false);
         playButton.GetComponentInChildren<TextMeshProUGUI>().text = "Continuar";
         actualState = State.Playing;
+        manager.tutorialObject1.SetActive(true);
+        manager.tutorialObject2.SetActive(true);
     }
 
     private void OnPause(InputValue value)

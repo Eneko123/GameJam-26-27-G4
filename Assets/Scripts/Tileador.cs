@@ -15,7 +15,7 @@ public class Tileador : MonoBehaviour
         foreach (Transform carretera in carreteras)
         {
             carretera.position +=
-                Vector3.down * gameManager.velocidad/velocidadCarretera * Time.deltaTime;
+                Vector3.down * gameManager.velocidad/ velocidadCarretera * Time.deltaTime;
 
             if (carretera.position.y <= limiteAbajo)
             {

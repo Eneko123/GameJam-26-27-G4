@@ -20,6 +20,9 @@ public class gameManager : MonoBehaviour
     public bool crshed = false;
     public bool ganado = false;
 
+    public GameObject tutorialObject1;
+    public GameObject tutorialObject2;
+
     private void Awake()
     {
         if (instance == null) instance = this;
@@ -59,5 +62,7 @@ public class gameManager : MonoBehaviour
         crshed = true;
         soundController.AccidenteSound();
         OnCrashed?.Invoke();
+        if (tutorialObject1.activeSelf) tutorialObject1.SetActive(false);
+        if (tutorialObject2.activeSelf) tutorialObject2.SetActive(false);
     }
 }
