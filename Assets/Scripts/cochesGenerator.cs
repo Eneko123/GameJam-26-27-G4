@@ -19,14 +19,6 @@ public class cochesGenerator : MonoBehaviour
         InvokeRepeating(nameof(GenerarCoche), 3f, tiempoGeneracion);
     }
 
-    // Update is called once per frame
-    void Update()
-    {
-        if (Input.GetKeyDown(KeyCode.Space))
-        {
-            GenerarCoche();
-        }
-    }
     void GenerarCoche()
     {
         int carril = Random.Range(0, 4);
