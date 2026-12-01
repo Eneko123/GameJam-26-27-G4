@@ -1,54 +1,69 @@
 
 using System.Collections;
 using UnityEngine;
+using UnityEngine.UI;
 using TMPro;
 using UnityEngine.SceneManagement;
 
 public class EfectoMaquinaDeEscribir : MonoBehaviour
 {
     public TextMeshProUGUI textoUI;
-    public string[] mensajes = new string[5];
+    public Image imagenACambiar;
 
-    public float velocidad = 1f;
+    public Sprite[] dibujos = new Sprite[5];
 
-    
+    public float velocidadTexto = 0.05f;
+    public float velocidadImagen = 0.1f;
+    public float pausaEntreMensajes = 1.5f;
+
     public AudioSource audioSource;
     public AudioClip sonidoTecla;
 
+    private string[] mensajes =
+    {
+        "Parece un dia mas utilizando tu Pesla...",
+        "pero te das cuenta de que...",
+        "esto no deberia funcionar asi",
+        "TU KESLA DE ULTIMA GENERACION HA SIDO",
+        "¡HACKEADO!"
+    };
+
     void Start()
     {
-        mensajes[0] = "Parece un dia mas utilizando tu Pesla...";
-        mensajes[1] = "pero te das cuenta de que...";
-        mensajes[2] = "esto no deberia funcionar asi";
-        mensajes[3] = "TU KESLA DE ULTIMA GENERACION HA SIDO";
-        mensajes[4] = "¡HACKEADO!";
-
-        StartCoroutine(MostrarTexto());
+        StartCoroutine(MostrarSecuencia());
     }
 
-    IEnumerator MostrarTexto()
+    IEnumerator MostrarSecuencia()
     {
-        for (int i = 0; i <= 4; i++)
+        for (int i = 0; i < mensajes.Length; i++)
         {
-            foreach (char letra in mensajes[i].ToCharArray())
+            // Cambiar la imagen correspondiente al mensaje
+            if (i < dibujos.Length && dibujos[i] != null)
+            {
+                imagenACambiar.sprite = dibujos[i];
+            }
+
+            // Escribir el mensaje letra a letra
+            textoUI.text = "";
+
+            foreach (char letra in mensajes[i])
             {
                 textoUI.text += letra;
 
-                
-                if (!char.IsWhiteSpace(letra) && audioSource != null && sonidoTecla != null)
+                if (!char.IsWhiteSpace(letra) &&
+                    audioSource != null &&
+                    sonidoTecla != null)
                 {
-                    audioSource.Stop();
-                    audioSource.clip = sonidoTecla;
-                    audioSource.Play();
+                    audioSource.PlayOneShot(sonidoTecla);
                 }
 
-                yield return new WaitForSeconds(velocidad);
+                yield return new WaitForSeconds(velocidadTexto);
             }
 
-            yield return new WaitForSeconds(2f);
-            textoUI.text = "";
+            // Esperar antes del siguiente mensaje
+            yield return new WaitForSeconds(pausaEntreMensajes);
         }
 
-        SceneManager.LoadScene("EscenaMartin");
+        SceneManager.LoadScene("EscenaPrincipal");
     }
 }

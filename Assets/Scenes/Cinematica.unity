@@ -136,7 +136,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &260162167
 RectTransform:
   m_ObjectHideFlags: 0
@@ -335,6 +335,37 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &998041830
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 998041832}
+  m_Layer: 0
+  m_Name: MaquinaDeDibujar
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &998041832
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 998041830}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1216006257
 GameObject:
   m_ObjectHideFlags: 0
@@ -449,7 +480,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+  m_Sprite: {fileID: 0}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -719,7 +750,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &1559331298
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -733,13 +764,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EfectoMaquinaDeEscribir
   textoUI: {fileID: 260162168}
-  mensajes:
-  - 
-  - 
-  - 
-  - 
-  - 
-  velocidad: 0.15
+  imagenACambiar: {fileID: 1596957936}
+  dibujos:
+  - {fileID: -2670696434164467666, guid: 5c7f0947b1fc6b8428607fd06fa29538, type: 3}
+  - {fileID: -3327893968578585566, guid: c0e82501c60c94047be97e0790a99eab, type: 3}
+  - {fileID: -1386683391063219287, guid: 26737ae5f88c49e428737ca7ec69de5d, type: 3}
+  - {fileID: -2680546240238353887, guid: d4756c791f393a8409cb99904a670739, type: 3}
+  - {fileID: -7594875349141364968, guid: 73e40774df895424d90ffb42484f0499, type: 3}
+  velocidadTexto: 0.1
+  velocidadImagen: 0.05
+  pausaEntreMensajes: 1
   audioSource: {fileID: 1559331300}
   sonidoTecla: {fileID: 8300000, guid: 98756610e79132d42833f09832a6d83c, type: 3}
 --- !u!4 &1559331299
@@ -970,7 +1004,7 @@ GameObject:
   - component: {fileID: 1596957937}
   - component: {fileID: 1596957936}
   m_Layer: 5
-  m_Name: Image
+  m_Name: ImagenACambiar
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1085,4 +1119,5 @@ SceneRoots:
   - {fileID: 1571729774}
   - {fileID: 880735684}
   - {fileID: 1559331299}
+  - {fileID: 998041832}
   - {fileID: 2132575947}
