@@ -16,7 +16,7 @@ public class gameManager : MonoBehaviour
     public float velocidadInicial = 120f;
     public float velocidadMaxima = 200f;
 
-    public bool gamePaused = true;
+    public bool gamePaused = false;
     public bool crshed = false;
     public bool ganado = false;
 
@@ -74,7 +74,7 @@ public class gameManager : MonoBehaviour
     private float ignorarEntradaHasta = 0f;
 
     // true mientras el juego esté pausado o recién reanudado
-    public bool EntradaBloqueada => gamePaused || Time.unscaledTime < ignorarEntradaHasta;
+    public bool EntradaBloqueada => Time.timeScale == 0 || Time.unscaledTime < ignorarEntradaHasta;
 
     public void BloquearEntrada(float segundos = 0.25f)
     {
