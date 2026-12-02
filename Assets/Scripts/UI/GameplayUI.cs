@@ -67,6 +67,7 @@ public class GameplayUI : MonoBehaviour
 
     private void Exit()
     {
+        Time.timeScale = 1f;
         SceneManager.LoadScene("Menu Principal");
     }
 
