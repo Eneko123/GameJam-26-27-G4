@@ -33,6 +33,7 @@ public class MovimientoCubo : MonoBehaviour, IMinijuego
     //--------------------------------------------------------
     private void Update()
     {
+        if (gameManager.instance.EntradaBloqueada) return;
         if (Input.GetMouseButtonDown(0) && estaEnSuelo)
         {
             if (EstaSobreSueloGrande())

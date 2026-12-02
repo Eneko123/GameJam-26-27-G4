@@ -89,7 +89,7 @@ public class RepararMotor : MonoBehaviour, IMinijuego
     private void IntentarReparar(InputAction.CallbackContext context)
     {
         if (terminado) return;
-
+        if (gameManager.instance.EntradaBloqueada) return;
         float distancia;
         float margen;
 

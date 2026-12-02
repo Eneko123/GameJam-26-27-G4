@@ -22,6 +22,8 @@ public class Player_move : MonoBehaviour, IMinijuego
 
     private void Update()
     {
+        if (gameManager.instance.EntradaBloqueada) return;
+
         if (Input.GetMouseButtonDown(0))
         {
             Vector3 mousePos = Input.mousePosition;

@@ -23,10 +23,11 @@ public class GameplayUI : MonoBehaviour
         manager.OnCrashed += GameOver;
         manager.OnVictoria += Victoria;
 
-        actualState = State.InMenu;
-        Time.timeScale = 0f;
-        informationText.text = "Quien ha hakeado mi Ñesla?";
-        playButton.GetComponentInChildren<TextMeshProUGUI>().text = "Jugar";
+        actualState = State.Playing;
+        manager.tutorialObject1.SetActive(true);
+        manager.tutorialObject2.SetActive(true);
+        //informationText.text = "Quien ha hakeado mi Ñesla?";
+        //playButton.GetComponentInChildren<TextMeshProUGUI>().text = "Jugar";
 
         playButton.onClick.AddListener(PCButtons);
         exitButton.onClick.AddListener(Exit);
@@ -45,12 +46,11 @@ public class GameplayUI : MonoBehaviour
     private void PCButtons()
     {
         Time.timeScale = 1.0f;
+        gameManager.instance.BloquearEntrada();
         manager.gamePaused = false;
         panel.SetActive(false);
         playButton.GetComponentInChildren<TextMeshProUGUI>().text = "Continuar";
         actualState = State.Playing;
-        manager.tutorialObject1.SetActive(true);
-        manager.tutorialObject2.SetActive(true);
     }
 
     private void OnPause(InputValue value)
@@ -59,6 +59,7 @@ public class GameplayUI : MonoBehaviour
 
         Time.timeScale = 0.0f;
         informationText.text = "Juego pausado";
+        playButton.GetComponentInChildren<TextMeshProUGUI>().text = "Continuar";
         manager.gamePaused = true;
         panel.SetActive(true);
         actualState = State.InMenu;
