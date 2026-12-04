@@ -386,7 +386,15 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Programacion:
+  m_text: 'JUEGO DE GAMEJAM CON LOS TEMAS
+
+    "hackeo"
+
+    "Esto no deberIA funcionar
+    ASI"
+
+
+    Programacion:
 
     Eneko Iglesias Galdeano
 
@@ -428,10 +436,12 @@ MonoBehaviour:
 
 
 
-    Minijuego de Bolas azules:
+    Minijuego de Bateria:
 
     Eneko
     Iglesias Galdeano
+
+    Alejandro Etayo Diez
 
 
 
@@ -439,94 +449,25 @@ MonoBehaviour:
 
     Minijuego de Saltos:
 
-    Alejandro Etayo Diez
+    Alejandro
+    Etayo Diez
 
 
 
 
 
-    Minijuego
-    de Laberinto:
-
-    Jon Torres Loiti
-
-
-
-
-
-    Minijuego de la Llave y minijuego
-    de Motor:
-
-    Marcos Delgado Perez
-
-
-
-
-
-    Montaje de Minijuegos y Carretera:
-
-    Eneko
-    Iglesias Galdeano
-
-    Martin Leoz Iturri
-
-
-
-
-
-    Menus:
-
-    Alejandro Etayo
-    Diez
-
-    Izaro Criado Garcia
-
-    Marcos Delgado Perez
-
-
-
-
-
-    Cinematica:
-
-    Nicolas
-    Amann Melgosa
-
-    Martin Leoz Iturri
-
-
-
-
-
-
-
-    Amor:
-
-    Marcos Delgado Perez
-
-
-
-
-
-    Ver
-    peliculas con su prima:
+    Minijuego de Marchas:
 
     Jon Torres Loiti
 
-
-
-
-
-    Vive en un pueblo y se
-    le va la luz:
-
-    Alejandro Etayo Diez
+    Alejandro
+    Etayo Diez
 
 
 
 
 
-    Imprevistos:
+    Minijuego de la Llave y minijuego de Motor:
 
     Marcos Delgado
     Perez
@@ -535,19 +476,81 @@ MonoBehaviour:
 
 
 
-    Jefe de seguridad del GitHub:
+    Montaje de Minijuegos y Carretera:
 
-    Jon Torres Loiti
+    Eneko Iglesias Galdeano
+
+    Martin
+    Leoz Iturri
 
 
 
 
 
-    El
-    duo Dinamico:
+    Menus:
 
     Alejandro Etayo Diez
 
+    Izaro Criado Garcia
+
+    Marcos
+    Delgado Perez
+
+
+
+
+
+    Cinematica:
+
+    Nicolas Amann Melgosa
+
+    Martin Leoz
+    Iturri
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    Vive en un pueblo y se le va la luz:
+
+    Alejandro
+    Etayo Diez
+
+
+
+
+
+    Imprevistos:
+
+    Marcos Delgado Perez
+
+
+
+
+
+    Jefe de seguridad
+    del GitHub:
+
+    Jon Torres Loiti
+
+
+
+
+
+    El duo Dinamico:
+
+    Alejandro Etayo
+    Diez
+
     Jon Torres Loiti
 
 
@@ -557,8 +560,7 @@ MonoBehaviour:
 
 
 
-    Muchas
-    Garcias Y Galicias por jugar
+    Muchas Garcias Y Galicias por jugar
 
 '
   m_isRightToLeft: 0
