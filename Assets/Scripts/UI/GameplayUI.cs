@@ -10,6 +10,10 @@ public class GameplayUI : MonoBehaviour
 {
     [SerializeField] private GameObject panel;
     [SerializeField] private TextMeshProUGUI informationText;
+    // Campos nuevos
+    [SerializeField] private GameObject textoNuevoRecord;
+    private bool nuevoRecord;
+    [SerializeField] private TextMeshProUGUI timerText;
     [SerializeField] private Button playButton;
     [SerializeField] private Button exitButton;
     public GameObject cristalRoto;
@@ -32,6 +36,14 @@ public class GameplayUI : MonoBehaviour
         playButton.onClick.AddListener(PCButtons);
         exitButton.onClick.AddListener(Exit);
         cristalRoto.SetActive(false);
+
+        textoNuevoRecord.SetActive(false);
+    }
+
+    void Update()
+    {
+        float t = manager.tiempoPartida;
+        timerText.text = string.Format("{0:00}:{1:00}", (int)(t / 60f), t % 60f);
     }
 
     private void OnDestroy()
@@ -86,6 +98,12 @@ public class GameplayUI : MonoBehaviour
 
     private void Victoria()
     {
+        nuevoRecord = false;
+        if (SesionActual.HayJugador)
+            nuevoRecord = RankingManager.Anadir(SesionActual.Nombre, SesionActual.Contacto, manager.tiempoPartida);
+
+        textoNuevoRecord.SetActive(nuevoRecord);
+
         Time.timeScale = 0f;
         informationText.text = "¡Has recuperado el control de tu Quesla!";
         manager.gamePaused = true;

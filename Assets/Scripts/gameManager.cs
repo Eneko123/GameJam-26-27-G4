@@ -80,4 +80,11 @@ public class gameManager : MonoBehaviour
     {
         ignorarEntradaHasta = Time.unscaledTime + segundos;
     }
+
+    public float tiempoPartida;
+
+    void Update()
+    {
+        if (!crshed && !ganado) tiempoPartida += Time.deltaTime;
+    }
 }
